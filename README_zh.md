@@ -58,8 +58,8 @@ gf-skills/
 
 ## 相关项目
 
-- [gf-ai-context](../gf-ai-context/) - 轻量级 AI 指令
-- [gf-mcp](../gf-mcp/) - MCP 执行工具
+- [gf-ai-context](https://github.com/zhanghoufu/gf-ai-context/) - 轻量级 AI 指令
+- [gf-mcp](https://github.com/zhanghoufu/gf-mcp/) - MCP 执行工具
 
 ## 许可证
 
