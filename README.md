@@ -1,5 +1,7 @@
 # gf-skills
 
+**Language / 语言:** [English](README.md) | [简体中文](README_zh.md)
+
 Comprehensive knowledge base for the GoFrame (GF) framework, optimized for AI coding assistants.
 
 ## Overview
@@ -56,8 +58,8 @@ Point your AI assistant (Claude Code, Cursor, Windsurf) to `SKILL.md` for compre
 
 ## Related Projects
 
-- [gf-ai-context](../gf-ai-context/) - Lightweight AI instructions
-- [gf-mcp](../gf-mcp/) - MCP execution tools
+- [gf-ai-context](https://github.com/zhanghoufu/gf-ai-context/) - Lightweight AI instructions
+- [gf-mcp](https://github.com/zhanghoufu/gf-mcp/) - MCP execution tools
 
 ## License
 

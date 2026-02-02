@@ -1,5 +1,7 @@
 # gf-skills
 
+**语言 / Language:** [简体中文](README_zh.md) | [English](README.md)
+
 GoFrame (GF) 框架综合知识库，专为 AI 编码助手优化。
 
 ## 概述
